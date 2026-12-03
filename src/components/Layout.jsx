@@ -5,7 +5,7 @@ const Layout = () => {
   return (
     <>
       <Navbar />
-      <main className="max-w-7xl mx-auto px-6 py-8">
+      <main className="">
         <Outlet />
       </main>
     </>
