@@ -2,7 +2,7 @@ import { Link } from "react-router";
 
 const Navbar = () => {
   return (
-    <header className="flex items-center justify-between h-20 border-b border-gray-200">
+    <header className="flex sticky top-0 z-50 bg-white items-center justify-between h-20 border-b border-gray-200">
       <Link to="/" className=" cursor-pointer text-3xl font-bold pl-10">
         JobSync <span className="text-purple-800 font-bold text-3xl">:</span>
       </Link>
