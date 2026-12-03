@@ -1,4 +1,5 @@
 import { ForCandidates } from "./ForCandidates";
+import { ForCompanies } from "./ForCompanies.jsx";
 
 const Hero = () => {
   return (
@@ -18,7 +19,7 @@ const Hero = () => {
       </div>
       <div className="flex gap-5 mx-5 justify-center items-center">
         <ForCandidates />
-        <ForCandidates />
+        <ForCompanies />
       </div>
     </section>
   );
