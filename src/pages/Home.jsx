@@ -1,5 +1,12 @@
+import Hero from "../home/Hero";
+
 const Home = () => {
-  return <div> This is for home</div>;
+  return (
+    <div className="bg-[#fef8fa] w-full">
+      {" "}
+      <Hero />
+    </div>
+  );
 };
 
 export default Home;
