@@ -30,8 +30,9 @@ const Navbar = () => {
 
       <div className="flex items-center gap-5 pr-10">
         <button className="cursor-pointer text-sm py-2 px-3 rounded-full hover:bg-gray-100">
-          Login
+          <Link to="/login"> Login</Link>
         </button>
+
         <button className="cursor-pointer text-sm py-2 px-3 rounded-full bg-black text-white hover:bg-gray-800">
           Signup
         </button>
