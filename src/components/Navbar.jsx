@@ -1,6 +1,6 @@
 import { Link, NavLink } from "react-router";
 
-const navLinkClass = ({ isActive }: { isActive: boolean }) =>
+const navLinkClass = ({ isActive }) =>
   `text-sm font-semibold ${
     isActive ? "text-black" : "text-gray-600 hover:text-black"
   }`;
