@@ -35,7 +35,7 @@ const Navbar = () => {
           Login
         </Link>
         <Link
-          to="/signup"
+          to="/register"
           className="rounded-full bg-black px-3 py-2 text-sm text-white hover:bg-gray-800"
         >
           Signup
