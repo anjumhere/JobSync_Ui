@@ -36,22 +36,6 @@ const Register = () => {
 
             <form onSubmit={handleSubmit} className="mt-8 flex flex-col gap-4">
               <div>
-                <label htmlFor="fullName" className="text-[11px] text-gray-500">
-                  Full name
-                </label>
-                <input
-                  id="fullName"
-                  name="fullName"
-                  type="text"
-                  value={form.fullName}
-                  onChange={handleChange}
-                  placeholder="Your full name"
-                  required
-                  className="mt-1 w-full rounded-full bg-[#f7f6f1] px-4 py-3 text-xs outline-none placeholder:text-gray-400 focus:ring-2 focus:ring-[#fdd85d]"
-                />
-              </div>
-
-              <div>
                 <label htmlFor="email" className="text-[11px] text-gray-500">
                   Email
                 </label>
@@ -96,16 +80,16 @@ const Register = () => {
                 type="submit"
                 className="mt-2 rounded-full bg-[#fdd85d] py-3 text-sm font-semibold text-[#051316] transition hover:bg-[#f5cc3f]"
               >
-                Submit
+                login
               </button>
             </form>
           </div>
 
           <div className="flex items-center justify-between text-[11px] text-gray-500">
             <p>
-              Have an account?{" "}
-              <Link to="/login" className="underline">
-                Sign in
+              Create an account{" "}
+              <Link to="/register" className="underline">
+                Register
               </Link>
             </p>
             <a href="#" className="underline">
