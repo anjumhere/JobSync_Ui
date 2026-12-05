@@ -1,5 +1,6 @@
 import { ForCandidates } from "./ForCandidates";
 import { ForCompanies } from "./ForCompanies.jsx";
+import LogoMarquee from "./LogoMarquee";
 
 const Hero = () => {
   return (
@@ -20,6 +21,9 @@ const Hero = () => {
       <div className="flex gap-5 mx-5 justify-center items-center">
         <ForCandidates />
         <ForCompanies />
+      </div>
+      <div className="py-10  border-y  border-gray-300 my-3 ">
+        <LogoMarquee />
       </div>
     </section>
   );
