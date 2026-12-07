@@ -1,6 +1,6 @@
 export const ForCandidates = () => {
   return (
-    <div className="flex flex-col overflow-hidden rounded-3xl bg-linear-to-b from-[#3a1824] via-[#111a1e] to-[#0b1215] px-8 pt-10 text-white md:px-9 md:pt-9">
+    <div className="flex flex-col overflow-hidden rounded-3xl bg-linear-to-b from-[#3a1824] via-[#111a1e] to-[#0b1215] px-8 py-10 text-white md:px-9 md:pt-9">
       <div className="flex flex-col items-start">
         <p className="font-mono text-base font-bold uppercase tracking-widest text-[#f9a8d4]">
           For Candidates
