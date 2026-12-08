@@ -1,40 +1,73 @@
+const features = [
+  {
+    num: "01",
+    tag: "JobSync Jobs",
+    title: "Post once. Reach every applicant.",
+    text: "Create your company, post jobs for free, and start receiving applications right away.",
+  },
+  {
+    num: "02",
+    tag: "JobSync Applicants",
+    title: "Review everyone in one place.",
+    text: "See each applicant's profile and resume, and update their status from applied to accepted.",
+  },
+  {
+    num: "03",
+    tag: "JobSync Dashboard",
+    title: "Hire faster, stay organised.",
+    text: "Manage all your companies and open roles from one dashboard, with nothing lost in your inbox.",
+  },
+];
+
 const FindHire = () => {
   return (
-    <div className=" flex ">
-      <div className="pl-10 flex flex-col gap-2">
-        <p className="text-[#f9a8d4] text-lg font-semibold ">For Companies</p>
-        <h1 className="text-6xl font-bold tracking-tight text-white">
-          Build the team
-        </h1>
-        <h1 className=" text-6xl font-bold tracking-tight text-white ">
-          that
-          <span className="font-normal text-[#f9a8d4] "> defines</span>
-        </h1>
-        <h1 className=" font-normal text-[#f9a8d4]  text-6xl ">what's next </h1>
-        <p className="py-5 text-white max-w-xl  font-semibold leading-relaxed text-balance text-white/80">
-          {" "}
-          The team you hire is the company you become. Wellfound is where
-          startup people come to be found, and where AI finds the ones who fit
-          your roles.
+    <div className="mx-auto grid max-w-7xl items-center py-10  bg-[#051316] gap-14 px-6 md:px-10 lg:grid-cols-2 lg:gap-20">
+      {/* left */}
+      <div className="flex flex-col items-start">
+        <p className="font-mono text-sm font-bold uppercase tracking-[0.2em] text-[#f9a8d4]">
+          For Companies
         </p>
-        <div className="flex gap-5 my-5">
-          <button
-            className="bg-[#d11f68]  py-4 px-8 rounded-full text-white font-bold"
-            type=""
-          >
+
+        <h2 className="mt-4 text-5xl font-medium leading-[1.05] tracking-tight text-white md:text-7xl">
+          Hire the people who
+          <span className="font-light italic text-[#f9a8d4]">
             {" "}
-            Find your next hire{" "}
+            move you forward.
+          </span>
+        </h2>
+
+        <p className="mt-8 max-w-lg text-lg leading-relaxed text-gray-400">
+          The team you hire is the company you become. JobSync is where anyone
+          can post a job, review applicants, and track every hire in one place.
+        </p>
+
+        <div className="mt-10 flex flex-wrap gap-4">
+          <button className="cursor-pointer rounded-full bg-[#d11f68] px-8 py-4 text-base font-bold text-white shadow-[0_8px_30px_rgba(209,31,104,0.35)] transition hover:bg-[#b81a5b]">
+            Post a job →
           </button>
-          <button
-            type=""
-            className=" py-4 px-8 border-2 border-gray-500  text-white  font-bold rounded-full"
-          >
-            {" "}
-            Schedule Demo
+          <button className="cursor-pointer rounded-full border border-white/25 px-8 py-4 text-base font-bold text-white transition hover:border-white/50">
+            See how it works
           </button>
         </div>
       </div>
-      <div></div>
+
+      {/* right */}
+      <div className="divide-y divide-white/10">
+        {features.map((f) => (
+          <div key={f.num} className="py-8 first:pt-0 last:pb-0">
+            <p className="font-mono text-sm font-bold uppercase tracking-widest text-[#f9a8d4]">
+              <span className="mr-3 font-normal text-[#f9a8d4]/70">
+                {f.num}
+              </span>
+              {f.tag}
+            </p>
+            <h3 className="mt-3 text-2xl font-bold text-white">{f.title}</h3>
+            <p className="mt-2 text-lg leading-relaxed text-gray-400">
+              {f.text}
+            </p>
+          </div>
+        ))}
+      </div>
     </div>
   );
 };
