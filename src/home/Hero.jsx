@@ -1,3 +1,4 @@
+import FindHire from "./FindHire";
 import { ForCandidates } from "./ForCandidates";
 import { ForCompanies } from "./ForCompanies.jsx";
 import LogoMarquee from "./LogoMarquee";
@@ -94,6 +95,10 @@ const Hero = () => {
           Trusted by teams at
         </p>
         <LogoMarquee />
+      </div>
+
+      <div className="  bg-[#051316] py-15">
+        <FindHire />
       </div>
     </section>
   );
