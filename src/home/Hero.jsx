@@ -1,4 +1,5 @@
 import FindHire from "./FindHire";
+import FindWork from "./FindWork";
 import { ForCandidates } from "./ForCandidates";
 import { ForCompanies } from "./ForCompanies.jsx";
 import LogoMarquee from "./LogoMarquee";
@@ -97,8 +98,9 @@ const Hero = () => {
         <LogoMarquee />
       </div>
 
-      <div className="  bg-[#051316] py-15">
+      <div className="   flex flex-col gap-5 py-15">
         <FindHire />
+        <FindWork />
       </div>
     </section>
   );
