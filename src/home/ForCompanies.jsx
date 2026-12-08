@@ -1,21 +1,18 @@
 export const ForCompanies = () => {
   return (
-    <div className="flex flex-col overflow-hidden rounded-3xl border border-pink-200 bg-linear-to-br from-[#fbd9e8] via-[#fde8f1] to-[#fff6fa] px-8 pt-10 text-[#051316] md:px-9 md:pt-9">
+    <div className="flex flex-col overflow-hidden rounded-3xl  border-ink-200 bg-linear-to-br from-[#fbd9e8] via-[#fde8f1] to-[#fff6fa] px-10 py-10  text-[#051316] md:px-9 md:pt-9">
       <div className="flex flex-col items-start">
         <p className="font-mono text-base font-bold uppercase tracking-widest text-[#d6246e]">
           For Companies
         </p>
-
-        <h2 className="mt-3 text-5xl font-semibold tracking-tight">
-          Find your
+        <h2 className="mt-3 whitespace-nowrap text-5xl font-semibold tracking-tight">
+          Find your{" "}
           <span className="font-light italic text-[#d6246e]">next hire.</span>
-        </h2>
-
+        </h2>{" "}
         <p className="mt-4 max-w-md text-lg leading-relaxed text-[#545454]">
           Post jobs free, review every applicant, and update their status in one
           place.
         </p>
-
         <button className=" cursor-pointer mt-8 rounded-full bg-[#d11f68] px-8 py-4 text-lg font-bold text-white shadow-[0_8px_30px_rgba(209,31,104,0.3)] transition hover:bg-[#b81a5b]">
           Start hiring →
         </button>
