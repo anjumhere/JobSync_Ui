@@ -16,7 +16,7 @@ const Register = () => {
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-slate-400 p-4 md:p-8">
-      <div className="grid w-full max-w-5xl overflow-hidden rounded-[2rem] bg-linear-to-b from-[#e9ebef] via-[#f1f1ee] to-[#fbe9a0] p-3 shadow-2xl md:grid-cols-2">
+      <div className="grid w-full max-w-5xl overflow-hidden rounded-[2rem] bg-linear-to-b from-[#e9ebef] via-[#f1f1ee] to-[#e8317f]-3 shadow-2xl md:grid-cols-2">
         {/* LEFT: form */}
         <div className="flex flex-col justify-between px-6 py-6 md:px-10">
           <Link
@@ -78,7 +78,7 @@ const Register = () => {
 
               <button
                 type="submit"
-                className="mt-2 rounded-full bg-[#fdd85d] py-3 text-sm font-semibold text-[#051316] transition hover:bg-[#f5cc3f]"
+                className=" cursor-pointer mt-2 rounded-full bg-[#fdd85d] py-3 text-sm font-semibold text-[#051316] transition hover:bg-[#f5cc3f]"
               >
                 login
               </button>
