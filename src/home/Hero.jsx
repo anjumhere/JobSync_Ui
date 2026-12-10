@@ -102,8 +102,9 @@ const Hero = () => {
 
       <div className="   flex flex-col gap-5 pt-15">
         <FindHire />
-        <Faqs />
         <FindWork />
+
+        <Faqs />
         <Footer />
       </div>
     </section>
