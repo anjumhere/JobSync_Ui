@@ -6,6 +6,7 @@ const FAQS = [
     answer:
       "Yes. Candidates can create a profile, browse jobs and apply for free. Recruiters can create a company and post jobs at no cost.",
   },
+
   {
     question: "How do I apply for a job?",
     answer:
